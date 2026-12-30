@@ -139,6 +139,9 @@ KVM console:
 
     ARP is not allowed for the additional IPv4 ranges by default. It can be
     turned on with additionaliprangesarp=true, which is needed if an Instance
-    should take over a floating IP in its own network.
+    should take over a floating IP in its own network. Without it, an
+    Instance may fail to open connections from an additional IP while it does
+    not know the MAC address of its gateway. Setting
+    net.ipv4.conf.all.arp_announce=2 in the Instance avoids this.
 
     Existing security groups have no additional IP ranges and work as before.
