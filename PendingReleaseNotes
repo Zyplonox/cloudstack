@@ -144,4 +144,7 @@ KVM console:
     not know the MAC address of its gateway. Setting
     net.ipv4.conf.all.arp_announce=2 in the Instance avoids this.
 
+    On XenServer and XCP-ng, additional IPv6 ranges have no effect, because
+    security groups drop all IPv6 traffic there.
+
     Existing security groups have no additional IP ranges and work as before.
